@@ -486,26 +486,28 @@
     height: 40rem !important;
   }
 </style>
-  <div id="stuWrap" style="position:fixed;bottom:110px;right:20px;z-index:2147483647;direction:rtl;">
-  <div id="stuMenu" style="display:none;margin-bottom:10px;background:rgba(22,16,43,0.96);border:1px solid rgba(224,36,195,0.45);border-radius:16px;padding:10px;min-width:200px;backdrop-filter:blur(10px);box-shadow:0 18px 40px rgba(0,0,0,0.55);">
-    <a href="resources.html" class="card-btn" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-      <span>سەرچاوە و هیبلەر</span>
-      <i class="fa-solid fa-arrow-left"></i>
+<div id="stuWrap" style="position:fixed;bottom:0;left:0;right:0;z-index:2147483647;direction:rtl;pointer-events:none;">
+  <div id="stuBar" style="display:none;pointer-events:auto;margin:0 auto 10px;width:min(94%,520px);background:rgba(22,16,43,0.96);border:1px solid rgba(224,36,195,0.45);border-radius:18px;padding:8px 10px;backdrop-filter:blur(12px);box-shadow:0 16px 40px rgba(0,0,0,0.6);display:none;gap:8px;justify-content:space-around;align-items:center;">
+    <a href="resources.html" class="card-btn" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 6px;font-size:12px;text-decoration:none;">
+      <i class="fa-solid fa-book-open"></i>
+      <span>سەرچاوە</span>
     </a>
-    <a href="lab.html" class="card-btn" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-      <span>تاقیگەکان</span>
-      <i class="fa-solid fa-arrow-left"></i>
+    <a href="lab.html" class="card-btn" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 6px;font-size:12px;text-decoration:none;">
+      <i class="fa-solid fa-flask"></i>
+      <span>تاقیگە</span>
     </a>
-    <a href="flashcards.html" class="card-btn" style="display:flex;justify-content:space-between;align-items:center;">
+    <a href="flashcards.html" class="card-btn" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 6px;font-size:12px;text-decoration:none;">
+      <i class="fa-solid fa-layer-group"></i>
       <span>فلاشکارت</span>
-      <i class="fa-solid fa-arrow-left"></i>
     </a>
   </div>
 
-  <button type="button" onclick="var m=document.getElementById('stuMenu');m.style.display=m.style.display==='block'?'none':'block';" class="card-btn" style="border:none;cursor:pointer;border-radius:14px;padding:12px 16px;box-shadow:0 12px 30px rgba(0,0,0,0.45);">
-    <i class="fa-solid fa-user-graduate"></i>
-    <span>خوێندکار</span>
-  </button>
+  <div style="display:flex;justify-content:flex-end;padding:0 16px 86px;">
+    <button type="button" onclick="var b=document.getElementById('stuBar');b.style.display=(b.style.display==='flex'?'none':'flex');" class="card-btn" style="pointer-events:auto;border:none;cursor:pointer;border-radius:16px;padding:11px 16px;box-shadow:0 12px 30px rgba(0,0,0,0.45);display:flex;align-items:center;gap:8px;">
+      <i class="fa-solid fa-user-graduate"></i>
+      <span>خوێندکار</span>
+    </button>
+  </div>
 </div>
   </body>
 </html>
